@@ -100,7 +100,7 @@ public class Home extends javax.swing.JFrame {
         String text = jTextField1.getText();
         textSecurityFacade.encryptedToFile(text, FILE_SECURITY_KEY, "encrypted.txt");
         JOptionPane.showMessageDialog(this,
-                "Text Successfully encrypted my Ass",
+                "Text Successfully encrypted",
                 "Confirmation Message",
                 JOptionPane.INFORMATION_MESSAGE);
         jTextField1.setText("");
